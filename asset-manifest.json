@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/aligarh-ride-system/static/css/main.507a3381.css",
+    "main.js": "/aligarh-ride-system/static/js/main.a54a4d51.js",
+    "static/media/logo.jpg": "/aligarh-ride-system/static/media/logo.ca970f7e6d675af6ba44.jpg",
+    "index.html": "/aligarh-ride-system/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.507a3381.css",
+    "static/js/main.a54a4d51.js"
+  ]
+}
